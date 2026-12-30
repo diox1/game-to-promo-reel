@@ -1,0 +1,9 @@
+{
+  "name": "game-to-promo-reel",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Films a browser game and cuts a vertical promo reel. Used by the Claude Code skill in this folder.",
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright": "1.66.1" }
+}

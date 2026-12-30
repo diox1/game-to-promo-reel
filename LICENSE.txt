@@ -1,0 +1,17 @@
+Game to promo reel, a skill for Claude Code
+Copyright 2026 HonestApps
+
+In plain words:
+
+You may use it for free, for your own games and for clients, paid work included.
+The reels you make with it are yours. You don't have to mention us.
+You may change it however you like, and share your changed version for free, with this file in it.
+
+Please don't sell the skill itself, alone or as part of a bundle.
+
+It comes as it is, without any promise that it works for you, and we are not liable for what happens when you use it.
+You are the one who checks that you may show the game, the music and everything else in your reel.
+
+ffmpeg, Node and Playwright are not in here. You install them yourself, and they have their own licences.
+
+Questions: hello@honestapps.io

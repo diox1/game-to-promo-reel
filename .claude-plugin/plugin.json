@@ -1,0 +1,9 @@
+{
+  "name": "game-to-promo-reel",
+  "version": "1.2.0",
+  "description": "Plays a browser game, films it and cuts one vertical promo reel. Needs no keys, posts nothing.",
+  "author": { "name": "HonestApps", "email": "hello@honestapps.io" },
+  "homepage": "https://vibestreams.app/reel",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "repository": "https://github.com/diox1/game-to-promo-reel"
+}

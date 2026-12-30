@@ -1,0 +1,12 @@
+{
+  "name": "honestapps",
+  "description": "One skill: a promo reel for your browser game.",
+  "owner": { "name": "HonestApps", "email": "hello@honestapps.io" },
+  "plugins": [
+    {
+      "name": "game-to-promo-reel",
+      "source": "./",
+      "description": "Plays a browser game, films it and cuts one vertical promo reel."
+    }
+  ]
+}
