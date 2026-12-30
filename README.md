@@ -29,7 +29,7 @@ Or as a plugin, inside Claude Code:
 /plugin install game-to-promo-reel@honestapps
 ```
 
-One of the two, not both. On the first run Claude asks to run `npm ci` and to fetch Playwright's browser. Start Claude Code again and say: **make a promo reel for my game**, with a link or a folder.
+One of the two, not both. Start Claude Code again and say: **make a promo reel for my game**, with a link or a folder. The first time, Claude asks to run `npm ci` and to fetch Playwright's browser.
 
 ## What it runs, downloads and contacts
 
